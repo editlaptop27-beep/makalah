@@ -1,0 +1,2 @@
+# makalah
+buat makalah cepat
